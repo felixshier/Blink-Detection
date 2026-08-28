@@ -1,3 +1,5 @@
+
+
 # Blink-Detection
 
 Blink-Detection is a repository designed to classify blinks in raw EEG signals using a 1D Convolutional Neural Network (CNN). When trained on the processed dataset (processed using functions from functions.py), the model achieved a peak accuracy of 95%.
@@ -14,7 +16,7 @@ BLINK: A Fully Automated Unsupervised Algorithm for Eye-Blink Detection in EEG S
 
 ## Pre-Processing
 
-The file functions.py contains all functions used to process the data prior to modelling. These functions can be used to split and label the original raw EEG signals into filtered two second intervals with binary classifications.
+The file functions.py contains all functions used to process the data prior to modelling. By default, `data_path` in `functions.py` points to the `data/EEG-IO` directory. These functions can be used to split and label the original raw EEG signals into filtered two second intervals with binary classifications.
 
 Below is one of the raw EEG signals prior to processing:
 
